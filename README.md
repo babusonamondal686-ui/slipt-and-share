@@ -1,16 +1,89 @@
-# React + Vite
+# 💰 Slipt and Share
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Slipt and Share** is a React-based expense splitting and sharing application designed to make managing shared expenses simple and convenient.
 
-Currently, two official plugins are available:
+The application helps users organize shared expenses, keep track of individual contributions, and understand how expenses are distributed among group members.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- **Expense Management:** Add and manage shared expenses.
+- **Expense Splitting:** Organize expenses among different people.
+- **Person Management:** View group members and their contributions.
+- **Expense Summary:** Get a clear overview of total expenses.
+- **User-Friendly Interface:** Simple and clean UI for easy navigation.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+- Lucide React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Project Structure
+
+```text
+slipt-and-share/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── ExpenseForm.jsx
+│   │   ├── ExpenseList.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── PersonCard.jsx
+│   │   └── Summary.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+## ⚙️ Installation and Setup
+
+Follow these steps to run the project locally.
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/babusonamondal686-ui/slipt-and-share.git
+```
+
+**2. Navigate to the project folder**
+
+```bash
+cd slipt-and-share
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in your terminal to view the application.
+
+## 🎯 Project Purpose
+
+The main goal of this project is to make shared expense management easier through a simple and interactive web application while improving practical skills in React.js and frontend development.
+
+## 👨‍💻 Developer
+
+**Babusona Mondal**
+
+- GitHub: [@babusonamondal686-ui](https://github.com/babusonamondal686-ui)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository and share your feedback!
+
+**Made with ❤️ using React.js**
